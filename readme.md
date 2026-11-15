@@ -29,3 +29,19 @@ tehdyt tehtävät:
 - Tehtävä 8: 2p
 
 yhteensä 10p
+
+---
+
+js-moduuli 4
+
+tehdyt tehtävät:
+
+- Tehtävä 1: 2p
+- Tehtävä 2: 2p
+- Tehtävä 3: 2p
+- Tehtävä 4: 2p
+- Tehtävä 7: 2p
+
+yhteensä 10p
+
+---

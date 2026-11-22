@@ -45,3 +45,16 @@ tehdyt tehtävät:
 yhteensä 10p
 
 ---
+
+js-moduuli 5
+
+tehdyt tehtävät: 
+
+- Tehtävä 1: 2p
+- Tehtävä 2: 3p
+- Tehtävä 5: 2p
+- Tehtävä 6: 4p
+
+yhteensä 11p
+
+Tehtävissä 2 ja 6 en saanut haettua ja tulostettua dataa konsoliin.

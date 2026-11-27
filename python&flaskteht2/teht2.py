@@ -17,7 +17,7 @@ app = Flask(__name__)
 def sanakirja(sanaeng):
     try: 
         print(os.getcwd())
-        with open("ohjelmisto2/python&flaskteht2/dictionary.json", "r") as tiedosto:
+        with open("python&flaskteht2/dictionary.json", "r") as tiedosto:
             kaannos = json.load(tiedosto)
         sanaeng_lowcase = sanaeng.lower()
         sanasuom = kaannos[sanaeng_lowcase]
